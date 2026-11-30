@@ -13,10 +13,8 @@ Users select one of three roles from the home menu: Customer, Kitchen, or Manage
 
 ## Core Features
 
-<!-- Upload the image to the assets folder as system-overview.png -->
-
 <p align="center">
-  <img src="c0eaadb2d550260766b77eca5f42d790.png" alt="Restaurant Management System Overview" width="800">
+  <img src="assets/c0eaadb2d550260766b77eca5f42d790.png" alt="Restaurant Management System Overview" width="800">
 </p>
 
 <p align="center">
