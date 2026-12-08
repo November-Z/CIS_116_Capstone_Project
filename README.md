@@ -74,7 +74,7 @@ Each member will develop their assigned system using shared data structures. The
 restaurant-management-system/
 ├── README.md
 ├── main.py
-├── data/
+└── data/
     ├── menu.json
     ├── orders.json
     └── sales.json
