@@ -74,15 +74,11 @@ Each member will develop their assigned system using shared data structures. The
 restaurant-management-system/
 ├── README.md
 ├── main.py
-├── customer.py
-├── kitchen.py
-├── manager.py
-├── storage.py
 ├── data/
-│   ├── menu.json
-│   ├── orders.json
-│   └── sales.json
-└── receipts/
+    ├── menu.json
+    ├── orders.json
+    └── sales.json
+
 ```
 
-`main.py` serves as the application entry point, while `storage.py` manages shared data persistence across the three systems.
+`main.py` serves as the application entry point, and data store all the data files.
