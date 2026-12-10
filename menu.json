@@ -1,0 +1,32 @@
+{
+    "Appetizers": {
+        "French Fries": 3.99,
+        "Mozzarella Sticks": 6.99,
+        "Onion Rings": 5.99,
+        "Chicken Wings": 8.99,
+        "Fried Pickles": 5.49
+    },
+    "Meals": {
+        "Cheeseburger": 10.99,
+        "Chicken Sandwich": 9.99,
+        "Grilled Chicken": 12.99,
+        "Steak": 18.99,
+        "Chicken Alfredo": 14.99,
+        "Fish and Chips": 13.99
+    },
+    "Desserts": {
+        "Chocolate Cake": 5.99,
+        "Cheesecake": 6.49,
+        "Ice Cream": 3.99,
+        "Apple Pie": 4.99,
+        "Brownie": 4.49
+    },
+    "Drinks": {
+        "Water": 0.00,
+        "Coke": 2.49,
+        "Sprite": 2.49,
+        "Lemonade": 2.99,
+        "Sweet Tea": 2.49,
+        "Coffee": 2.99
+    }
+}

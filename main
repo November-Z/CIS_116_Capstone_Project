@@ -1,1 +1,53 @@
-print("Hello World")
+# Evan's functions
+
+def print_menu():
+
+def print_cart(cart):
+
+def get_item_to_add_to_cart():
+
+def add_to_cart(cart, item):
+
+# Blake's functions
+
+# Arnold's functions
+
+def main():
+
+    print("Welcome to the Restaurant Management System!")
+    bool = True
+    while bool:
+        selection = input("which are you?\n(1) Customer\n(2) Kitchen Staff\n(3) Manager\n(4) Exit\nInput the number associated with your selection: ")
+
+        if selection == '1': # Customer section of code
+            customer_bool = True
+            cart = [] # Initialize an empty cart for the customer
+            while customer_bool:
+                customer_selection = input("What would you like to do?\n(1) View Menu\n(2) Select Item to Add to Cart\n(3) View Cart\n(4) Checkout\n(5) Exit\nInput the number associated with your selection: ")
+                if customer_selection == '1': # Print the menu
+                    print_menu()
+                elif customer_selection == '2': # Asks what item the customer wants to add to their cart
+                    item = get_item_to_add_to_cart()
+                    add_to_cart(cart, item)
+                elif customer_selection == '3': # Shows the customer their cart
+                    # Code to view cart
+                    print_cart(cart)
+                elif customer_selection == '4': # Checkout
+                    # Code for checkout
+                elif customer_selection == '5': # Exit to the main menu
+                    customer_bool = False
+                else:
+                    print("Invalid input. Please try again.")
+
+        elif selection == '2': # Kitchen staff section of code
+            # Blake's code for kitchen staff
+
+        elif selection == '3': # Manager section of code
+            # Arnold's code for manager
+
+        elif selection == '4': # Exit the program
+            bool = False
+            print("Goodbye!")
+
+        else:
+            print("Invalid input. Please try again.")
