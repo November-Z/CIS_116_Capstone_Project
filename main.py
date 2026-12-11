@@ -161,7 +161,7 @@ def manager_system():
 
 # Main 
 def main():
-
+    orders = []
     print("Welcome to the Restaurant Management System!")
     bool = True
     while bool:
@@ -184,6 +184,7 @@ def main():
                     total = sum(price for item in cart for price in item.values())
                     print(f"Your total is: ${total:.2f}")
                     print(f"Thank you for your order!")
+                    orders.append(cart)
                     customer_bool = False  # Exit the customer loop after checkout
                 elif customer_selection == '5': # Exit to the main menu
                     customer_bool = False
@@ -192,6 +193,20 @@ def main():
 
         #elif selection == '2': # Kitchen staff section of code
             # Blake's code for kitchen staff
+
+        elif selection == '2':
+            print()
+            if len(orders) > 0:
+                print("Current orders: ")
+                for i in len(orders):
+                    print(f"{i+1}. {orders[i-1]}")
+
+                order = input(f"Which order would you like to work on?")
+                orders.remove(order)
+
+            else:
+                print("You are caught up.")
+                print()
 
         #elif selection == '3': # Manager section of code
             # Arnold's code for manager
