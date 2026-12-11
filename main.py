@@ -56,9 +56,10 @@ def add_menu_item():
         menu = json.load(file)
 
     category = input("Enter the category: ")
-    item_name = input("Enter the item name: ")
+    
 
     if category in menu:
+        item_name = input("Enter the item name: ")
         if item_name not in menu[category]:
             price = input("Enter the price: ")
             if price.isdigit():
