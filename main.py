@@ -12,6 +12,7 @@ def print_menu():
             print(f"{item}: ${price:.2f}")
 
 def print_cart(cart):
+    print()
     print("Your cart contains:")
     for item in cart:
         for item_name, price in item.items():
