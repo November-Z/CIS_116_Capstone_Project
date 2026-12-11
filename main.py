@@ -165,9 +165,9 @@ def manager_system():
 def main():
     orders = []
     print("Welcome to the Restaurant Management System!")
-    print()
     bool = True
     while bool:
+        print()
         selection = input("which are you?\n(1) Customer\n(2) Kitchen Staff\n(3) Manager\n(4) Exit\nInput the number associated with your selection: ")
 
         if selection == '1': # Customer section of code
