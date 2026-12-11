@@ -21,6 +21,7 @@ def add_to_cart(cart):
     with open("menu.json", "r") as file:
         menu = json.load(file)
     while True:
+        print()
         item_to_add = input("Enter the name of the item you want to add to your cart: ")
 
         # Check ALL categories before saying "not found"
@@ -163,6 +164,7 @@ def manager_system():
 def main():
     orders = []
     print("Welcome to the Restaurant Management System!")
+    print()
     bool = True
     while bool:
         selection = input("which are you?\n(1) Customer\n(2) Kitchen Staff\n(3) Manager\n(4) Exit\nInput the number associated with your selection: ")
@@ -171,6 +173,7 @@ def main():
             customer_bool = True
             cart = [] # Initialize an empty cart for the customer
             while customer_bool:
+                print()
                 customer_selection = input("What would you like to do?\n(1) View Menu\n(2) Select Item to Add to Cart\n(3) View Cart\n(4) Checkout\n(5) Exit\nInput the number associated with your selection: ")
                 if customer_selection == '1': # Print the menu
                     print_menu()
