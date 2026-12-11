@@ -36,6 +36,18 @@ def add_to_cart(cart):
 
 # Blake's functions
 
+def print_orders(orders):
+    for i in range(len(orders)):
+        items = []
+        print(f"{i+1}.", end=" ")
+
+        order = list(orders[i])
+        for item in order:
+            for key in item:
+                items.append(key)
+        print(items)
+        print()
+
 
 # Arnold's functions
 
@@ -206,24 +218,14 @@ def main():
                 
                 if len(orders) > 0:
                     print("Current orders: ")
-                    for i in range(len(orders)):
-                        items = []
-                        print(f"{i+1}.", end=" ")
-
-                        order = list(orders[i])
-                        for item in order:
-                            for key in item:
-                                items.append(key)
-                        print(items)
-                        print()
+                    print_orders(orders)
                         
-                    print("Which order would you like to work on?")
+                    print("Which order would you like to work on?", end=" ")
                     order = int(input())
                     orders.pop(order-1)
 
                 else:
                     print("You are caught up.")
-                    print()
                     chef = False
 
         #elif selection == '3': # Manager section of code
