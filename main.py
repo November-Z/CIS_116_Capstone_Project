@@ -222,7 +222,10 @@ def main():
                         
                     print("Which order would you like to work on?", end=" ")
                     order = int(input())
-                    orders.pop(order-1)
+                    if order in range(1,len(orders)+1):
+                        orders.pop(order-1)
+                    else:
+                        print("Invalid order ID")
 
                 else:
                     print("You are caught up.")
