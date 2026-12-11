@@ -34,6 +34,7 @@ def add_to_cart(cart):
 
 # Blake's functions
 
+
 # Arnold's functions
 
 def add_menu_item():
@@ -195,18 +196,30 @@ def main():
             # Blake's code for kitchen staff
 
         elif selection == '2':
-            print()
-            if len(orders) > 0:
-                print("Current orders: ")
-                for i in len(orders):
-                    print(f"{i+1}. {orders[i-1]}")
-
-                order = input(f"Which order would you like to work on?")
-                orders.remove(order)
-
-            else:
-                print("You are caught up.")
+            chef = True
+            while chef:
                 print()
+                items = []
+                if len(orders) > 0:
+                    print("Current orders: ")
+                    for i in range(len(orders)):
+                        print(f"{i+1}.", end=" ")
+
+                        order = list(orders[i])
+                        for item in order:
+                            for key in item:
+                                items.append(key)
+                    print(items)
+                    print()
+                        
+                    print("Which order would you like to work on?")
+                    order = int(input())
+                    orders.pop(order-1)
+
+                else:
+                    print("You are caught up.")
+                    print()
+                    chef = False
 
         #elif selection == '3': # Manager section of code
             # Arnold's code for manager
