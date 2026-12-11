@@ -195,7 +195,7 @@ def main():
 
         #elif selection == '3': # Manager section of code
             # Arnold's code for manager
-        elif selection == '5':
+        elif selection == '3':
             managersystem()
 
         elif selection == '4': # Exit the program
