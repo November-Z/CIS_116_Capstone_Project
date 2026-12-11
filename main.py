@@ -240,9 +240,12 @@ def main():
                     print_orders(orders)
                         
                     print("Which order would you like to work on?", end=" ")
-                    order = int(input())
-                    if order in range(1,len(orders)+1):
-                        orders.pop(order-1)
+                    
+                    order = input()
+                    if order.isdigit():
+                        order = int(order)
+                        if order in range(1,len(orders)+1):
+                            orders.pop(order-1)
                     else:
                         print("Invalid order ID")
 

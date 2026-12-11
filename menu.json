@@ -4,10 +4,11 @@
         "Mozzarella Sticks": 6.99,
         "Onion Rings": 5.99,
         "Chicken Wings": 8.99,
-        "Fried Pickles": 5.49
+        "Fried Pickles": 5.49,
+        "Onion blossom": 15.0,
+        "Onion Blossom": 15.0
     },
     "Meals": {
-        "Cheeseburger": 10.99,
         "Chicken Sandwich": 9.99,
         "Grilled Chicken": 12.99,
         "Steak": 18.99,
@@ -22,7 +23,7 @@
         "Brownie": 4.49
     },
     "Drinks": {
-        "Water": 0.00,
+        "Water": 0.0,
         "Coke": 2.49,
         "Sprite": 2.49,
         "Lemonade": 2.99,
