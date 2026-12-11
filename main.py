@@ -203,18 +203,19 @@ def main():
             chef = True
             while chef:
                 print()
-                items = []
+                
                 if len(orders) > 0:
                     print("Current orders: ")
                     for i in range(len(orders)):
+                        items = []
                         print(f"{i+1}.", end=" ")
 
                         order = list(orders[i])
                         for item in order:
                             for key in item:
                                 items.append(key)
-                    print(items)
-                    print()
+                        print(items)
+                        print()
                         
                     print("Which order would you like to work on?")
                     order = int(input())
