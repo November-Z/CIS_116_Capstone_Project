@@ -75,9 +75,7 @@ restaurant-management-system/
 ├── README.md
 ├── main.py
 └── data/
-    ├── menu.json
-    ├── orders.json
-    └── sales.json
+    └── menu.json
 
 ```
 
