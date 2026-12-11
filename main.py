@@ -73,15 +73,20 @@ def add_menu_item():
                     json.dump(menu, file, indent=4)
 
                 print("Item added successfully!")
+                print()
             else:
                 print("Invalid price.")
+                print()
         else:
             print("Item already exists.")
+            print()
     else:
         print("Category doesn't exist.")
+        print()
 
 def remove_menu_item():
     print("Remove Menu Item")
+    print()
     with open("menu.json", "r") as file:
             menu = json.load(file)
     
@@ -94,10 +99,13 @@ def remove_menu_item():
             with open("menu.json", "w") as file:
                     json.dump(menu, file, indent=4)
             print("Item removed successfully!")
+            print()
         else:
             print("Item doesn't exist")
+            print()
     else:
         print("Category doesn't exist")
+        print()
     
 
 def update_price():
@@ -111,18 +119,23 @@ def update_price():
     if category in menu:
         if item_name in menu[category]:
             print(f"Current price: ${menu[category][item_name]:.2f}")
+            print()
             new_price = float(input("Enter the new price:"))
             if new_price >= 0:
                 menu[category][item_name] = new_price
                 with open("menu.json", "w") as file:
                     json.dump(menu, file, indent=4)
                 print("Price upated!")
+                print()
             else:
                  print("Invalid Price")
+                 print()
         else:
             print("Invalid item name")
+            print()
     else:
         print("invliad category name")
+        print()
 
 def set_discount():
     print("Set Discount")
@@ -139,8 +152,10 @@ def set_discount():
             json.dump(menu, file, indent=4)
 
         print("Discounted applied")
+        print()
     else:
         print("Invalid number")
+        print()
 
 def manager_system():
     manager_system_state = 0
@@ -176,6 +191,7 @@ def manager_system():
 
         else:
             print("Invalid input. Please try again.")
+            print()
 
 # Main 
 def main():
