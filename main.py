@@ -36,7 +36,7 @@ def add_to_cart(cart):
 
 # Arnold's functions
 
-def menu_item():
+def add_menu_item():
     with open("menu.json", "r") as file:
         menu = json.load(file)
 
