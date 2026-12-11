@@ -213,7 +213,6 @@ def main():
                 elif customer_selection == '2': # Asks what item the customer wants to add to their cart
                     cart = add_to_cart(cart)
                 elif customer_selection == '3': # Shows the customer their cart
-                    # Code to view cart
                     print_cart(cart)
                 elif customer_selection == '4': # Checkout
                     print_cart(cart)
@@ -227,10 +226,7 @@ def main():
                 else:
                     print("Invalid input. Please try again.")
 
-        #elif selection == '2': # Kitchen staff section of code
-            # Blake's code for kitchen staff
-
-        elif selection == '2':
+        elif selection == '2': # Kitchen staff section of code
             chef = True
             while chef:
                 print()
@@ -250,9 +246,7 @@ def main():
                     print("You are caught up.")
                     chef = False
 
-        #elif selection == '3': # Manager section of code
-            # Arnold's code for manager
-        elif selection == '3':
+        elif selection == '3': # Manager section of code
             manager_system()
 
         elif selection == '4': # Exit the program
