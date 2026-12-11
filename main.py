@@ -36,6 +36,130 @@ def add_to_cart(cart):
 
 # Arnold's functions
 
+def menu_item():
+    with open("menu.json", "r") as file:
+        menu = json.load(file)
+
+    category = input("Enter the category: ")
+    item_name = input("Enter the item name: ")
+    price = float(input("Enter the price: "))
+
+    if category in menu:
+        if item_name not in menu[category]:
+            price = float(input("Enter the price: "))
+
+            if price >= 0:
+                menu[category][item_name] = price
+
+                with open("menu.json", "w") as file:
+                    json.dump(menu, file, indent=4)
+
+                print("Item added successfully!")
+            else:
+                print("Invalid price.")
+        else:
+            print("Item already exists.")
+    else:
+        print("Category doesn't exist.")
+
+def remove_menu_item():
+    print("Remove Menu Item")
+    with open("menu.json", "r") as file:
+            menu = json.load(file)
+    
+    category = input("Enter the category: ")
+    item_name = input("Enter the item name: ")
+
+    if category in menu:
+        if item_name in menu[category]:
+            del menu[category][item_name]
+            with open("menu.json", "w") as file:
+                    json.dump(menu, file, indent=4)
+            print("Item removed successfully!")
+        else:
+            print("Item doesn't exist")
+    else:
+        print("Category doesn't exist")
+    
+
+def update_price():
+    print("Update Price")
+    with open("menu.json", "r") as file:
+        menu = json.load(file)
+        
+    category = input("Enter the category: ")
+    item_name = input("Enter the item name: ")
+
+    if category in menu:
+        if item_name in menu[category]:
+            print(f"Current price: ${menu[category][item_name]:.2f}")
+            new_price = float(input("Enter the new price:"))
+            if new_price >= 0:
+                menu[category][item_name] = new_price
+                with open("menu.json", "w") as file:
+                    json.dump(menu, file, indent=4)
+                print("Price upated!")
+            else:
+                 print("Invalid Price")
+        else:
+            print("Invalid item name")
+    else:
+        print("invliad category name")
+
+def set_discount():
+    print("Set Discount")
+    with open("menu.json", "r") as file:
+        menu = json.load(file)
+    print_menu()
+    discount = float(input("Enter the discount(0 - 100%): "))
+    if discount >= 0 and discount <= 100:
+        discount_factor = 1 - discount/100
+        for category in menu:
+            for item in menu[category]:
+                menu[category][item] = menu[category][item] * discount_factor
+        with open("menu.json", "w") as file:
+            json.dump(menu, file, indent=4)
+
+        print("Discounted applied")
+    else:
+        print("Invalid number")
+
+def manager_system():
+    manager_system_state = 0
+
+    while manager_system_state == 0:
+        print("===== Manager System =====")
+        print("1. View Menu")
+        print("2. Add Menu Item")
+        print("3. Remove Menu Item")
+        print("4. Update Price")
+        print("5. Set Discount")
+        print("6. Return to Main Menu")
+
+        menu_selection = input("Please enter your selection: ")
+
+        if menu_selection == "1":
+            print_menu()
+
+        elif menu_selection == "2":
+            add_menu_item()
+
+        elif menu_selection == "3":
+            remove_menu_item()
+
+        elif menu_selection == "4":
+            update_price()
+
+        elif menu_selection == "5":
+            set_discount()
+
+        elif menu_selection == "6":
+            manager_system_state = 1
+
+        else:
+            print("Invalid input. Please try again.")
+
+# Main 
 def main():
 
     print("Welcome to the Restaurant Management System!")
@@ -71,6 +195,8 @@ def main():
 
         #elif selection == '3': # Manager section of code
             # Arnold's code for manager
+        elif selection == '5':
+            managersystem()
 
         elif selection == '4': # Exit the program
             bool = False
