@@ -57,7 +57,12 @@ def add_menu_item():
 
     category = input("Enter the category: ")
     item_name = input("Enter the item name: ")
-    price = float(input("Enter the price: "))
+    price = input("Enter the price: ")
+    if price.isdigit():
+        price = float(price)
+    else:
+        print("The answer is invalid")
+
 
     if category in menu:
         if item_name not in menu[category]:
